@@ -13651,3 +13651,46 @@ body[data-aos-easing="ease-in-out-quart"] [data-aos] {
     transform: perspective(2500px) rotateX(0);
   }
 }
+
+/* Reusable pill tag for newly featured portfolio cards. */
+.new-tag {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 1;
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background-color: #3b3054;
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.roomscan-password-modal .modal-content {
+  border: 1px solid var(--bs-gray-700) !important;
+}
+.roomscan-password-modal .modal-header,
+.roomscan-password-modal .modal-footer {
+  border-color: var(--bs-gray-700) !important;
+}
+.roomscan-password-modal .roomscan-password-field {
+  display: block;
+}
+.roomscan-password-modal #roomScanPasswordInput {
+}
+.roomscan-password-modal #roomScanPasswordInput {
+  min-height: 3.25rem;
+  padding-right: 0.75rem;
+  border: 1px solid var(--bs-gray-700);
+  border-radius: 8pt;
+  background-color: var(--bs-gray-200);
+  color: var(--bs-gray-900);
+}
+.roomscan-password-modal #roomScanPasswordInput:focus {
+  border-color: var(--bs-gray-700);
+  background-color: var(--bs-gray-100);
+  box-shadow: 0 0 0 0.2rem rgba(73, 80, 87, 0.25);
+}

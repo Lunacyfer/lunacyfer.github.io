@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html class="h-100" lang="en"><!-- InstanceBegin template="/Templates/MainTemplate.dwt" codeOutsideHTMLIsLocked="false" -->
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,shrink-to-fit=no" />
+    <meta name="description" content="Room Scan: shaping a guided room-scanning experience for Pearson PTE Express. UX research, prototyping and testing.">
+	   <meta name="keywords" content="Senior UX/UI Designer, UX/UI Design Portfolio, User Experience Design, User Interface Design, Product Design, UI/UX Designer Portfolio, Interaction Design, Usability Expert, Web Design Projects, Mobile App Design, User-Centered Design, Information Architecture, Wireframing, Prototyping, User Research, Design Thinking, Responsive Web Design, Usability Testing, Mobile UI Design, Graphic Design Portfolio, London designer, UX designer London">
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="img/apple-touch-icon.png" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="img/favicon-32x32.png" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="img/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="img/favicon.png" />
+    <meta name="author" content="Gaspare Frazzitta" />
+    <meta name="generator" content="brain" />
+    <meta name="HandheldFriendly" content="true" />
+    <!-- InstanceBeginEditable name="doctitle" -->
+    <title>Gaspare Frazzitta Portfolio | PTE Express Room Scan</title>
+    <!-- InstanceEndEditable -->
+    <link rel="stylesheet" href="css/theme.css" />
+
+    <style>
+      /* inter-300 - latin */
+      @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 300;
+        font-display: swap;
+        src: local(""), url("fonts/inter-v12-latin-300.woff2") format("woff2"),
+url("fonts/inter-v12-latin-300.woff") format("woff"); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+      }
+
+      /* inter-400 - latin */
+      @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: local(""),
+url("fonts/inter-v12-latin-regular.woff2") format("woff2"),
+url("fonts/inter-v12-latin-regular.woff") format("woff"); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+      }
+
+      @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+        src: local(""), url("fonts/inter-v12-latin-500.woff2") format("woff2"),
+url("fonts/inter-v12-latin-500.woff") format("woff"); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+      }
+      @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: local(""), url("fonts/inter-v12-latin-700.woff2") format("woff2"),
+url("fonts/inter-v12-latin-700.woff") format("woff"); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+      }
+      .PearsonBrand {
+        background-color: #512eab !important;
+      }
+      .roomscan-market-card {
+        height: 260px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+      .roomscan-market-card p {
+        max-width: 34ch;
+      }
+      .roomscan-metric-card {
+        height: auto;
+        min-height: 430px;
+      }
+      @media (max-width: 767.98px) {
+        .roomscan-metric-card {
+          min-height: 360px;
+        }
+      }
+      #testing-changes-table {
+        font-family: "Inter", sans-serif;
+        font-size: 0.875rem;
+      }
+      #testing-changes-table th {
+        font-size: 0.8rem;
+        font-weight: 500;
+      }
+      #testing-changes-table caption {
+        font-size: 0.8rem;
+        font-weight: 400;
+      }
+    </style>
+  <!-- InstanceBeginEditable name="head" -->
+    <!-- InstanceEndEditable -->
+  </head>
+
+  <body
+    class="bg-black text-white mt-0"
+    data-bs-spy="scroll"
+    data-bs-target="#navScroll">
+    <nav
+      id="navScroll"
+      class="navbar navbar-dark bg-black fixed-top px-vw-5"
+      tabindex="0">
+      <div class="container">
+        <a
+          class="navbar-brand pe-md-4 fs-4 col-12 col-md-auto text-center"
+          href="index.html">
+          <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 20 20" height="30" width="30" style="enable-background:new 0 0 20 20;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#E8E73E;}
+</style>
+<path class="st0" d="M16.6,13.1l0.6-4.7l0,0c0.1-0.4,0.1-0.7,0.1-1.1c0-3.8-3.1-7-7-7s-7,3.1-7,7c0,0.3,0,0.5,0,0.8l0,0
+	c0,0,0,0.8,0.4,2.1c-0.6,0.5-1.4,1.3-0.8,2.3c0.3,0.6,1.1,0.5,1.7,0.3c1.6,3.3,5,7,12.6,6.8l-0.2-0.9C16.6,16.9,16.4,15,16.6,13.1z
+	 M12.9,3.3c0.5,0,0.9,0.5,0.9,1.2s-0.4,1.2-0.9,1.2s-0.9-0.5-0.9-1.2S12.3,3.3,12.9,3.3z M6.6,5.6C6.1,5.6,5.7,5,5.7,4.4
+	s0.4-1.2,0.9-1.2s0.9,0.5,0.9,1.2S7.1,5.6,6.6,5.6z M9.8,8.5c-0.8,0-1.5-0.9-1.5-2S9,5.3,9.8,5.3c0.8,0,1.5,0,1.5,1.1
+	S10.6,8.5,9.8,8.5z M11.2,12.2c-0.7-1.4,1.2-2.6,1.2-2.6c-1.2,1.4-0.7,2.2-0.1,2.5c0.6,0.3,2.2-0.6,2.2-0.6S12.2,14.3,11.2,12.2z"/>
+</svg>
+          <span class="ms-md-1 mt-1 fw-bolder me-md-5">Gasp UX Design</span>
+        </a>
+
+        <ul
+          class="navbar-nav mx-auto mb-2 mb-lg-0 list-group list-group-horizontal">
+          <li class="nav-item">
+            <a class="nav-link fs-6" href="index.html#portfolioboxes" aria-label="Homepage">
+              Portfolio
+            </a>
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link fs-6"
+              href="about.html"
+              aria-label="About me page">
+              About me
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <!-- TOP MARGIN BOX -->
+      <div class="py-vh-3"></div>
+      <!-- TOP MARGIN BOX -->
+
+		
+	<!-- CONTENT -->
+	<!-- InstanceBeginEditable name="PageContent" -->
+      <div class="container px-vw-5 position-relative" data-aos="fade">
+        <div class="pt-0 mt-5">
+          <span class="h5 text-secondary fw-lighter">Pearson · PTE Express</span>
+          <h2 class="display-4">Room Scan</h2>
+        </div>
+      </div>
+      <div class="container px-vw-5 py-vh-3">
+        <div class="row d-flex align-items-center">
+          <div class="col-12 col-lg-7" data-aos="fade-right"><img src="img/room_scan_hero.png" width="100%" alt="PTE Express candidate dashboard and test experience" class="img-fluid rounded-5" /></div>
+          <div class="col-12 col-lg-5" data-aos="fade">
+            <h3 class="pt-5">The project</h3>
+            <p class="text-secondary">PTE Express is Pearson’s one-hour digital English proficiency test for students applying to US universities. It assesses all four language skills, with scores available within 15 minutes and official certificates within 48 hours.</p>
+            <p class="text-secondary">Room Scan adds a guided 360° scan of the candidate’s surroundings before the assessment, giving proctors visibility of potential security risks beyond the webcam. I led the UX direction from research to realistic, AI-generated prototypes that shaped the final implementation.
+
+              Now fully adopted across PTE Express, the feature improves proctor review quality through clearer, more actionable evidence, strengthens test security and builds confidence with institutional partners. Crucially, it integrates seamlessly into the existing candidate journey without negatively impacting test setup completion rates.</p>
+            <a href="Room_scan_video.mp4" class="btn btn-m btn-outline-light fs-6 mt-3" target="_blank" rel="noopener noreferrer" aria-label="Play the Room Scan prototype demo">Play prototype demo</a>
+          </div>
+        </div>
+      </div>
+      <div class="container px-vw-5 py-vh-5">
+        <div class="row d-flex align-items-center">
+          <div class="col-12 col-lg-7 text-lg-end" data-aos="fade-right">
+            <h3 class="pt-5">The personas behind PTE Express</h3>
+            <p class="text-secondary">The experience connects three key user groups: test takers complete the assessment, Pearson’s internal proctors review and validate results through the ScoreKeeper dashboard, and institutions receive verified outcomes through an SRW API integration to support their admissions decisions.</p>
+            <img
+              src="img/personas.png"
+              width="100%"
+              height="auto"
+              alt="Room Scan guidance and progress feedback during testing"
+              class="img-fluid rounded-2"
+              loading="lazy" />
+          </div>
+          <div class="col-12 col-lg-5" data-aos="fade">
+            <h3 class="h6">Test Takers</h3>
+            <p class="text-tertiary">Students who want to demonstrate their English proficiency to access higher education in the US. They need an accessible, straightforward and flexible testing experience that allows them to prove their abilities and receive results quickly.</p>
+            <div class="border-top border-secondary pt-4 mt-4"></div>
+            <h3 class="h6">Proctors</h3>
+            <p class="text-tertiary">Professionals responsible for reviewing test sessions, identifying suspicious
+              behaviour and certifying test results. They need reliable evidence and effective tools to make accurate decisions while maintaining the integrity of the assessment and Pearson.</p>
+            <div class="border-top border-secondary pt-4 mt-4"></div>
+            <h3 class="h6">Institutions</h3>
+            <p class="text-tertiary">US Universities partnered with Pearson looking for reliable proof of students’
+              English proficiency. They need
+              confidence that results are genuine and
+              students have completed the test fairly,
+              without cheating.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-dark"><div class="container px-vw-5 py-vh-3"><div class="row d-flex align-items-center">
+        <div class="col-12 col-lg-5 text-lg-end" data-aos="fade-right"><h3 class="pt-5">The challenge</h3><p class="text-secondary">PTE Express already used webcam recording and automated flags for screenshots, tab switching and unauthorised software. Research with Product and Marketing showed these measures might not be enough to support expansion into new markets.</p><p class="text-secondary">AI-assisted research and synthetic personas helped us explore ways a candidate might conceal their surroundings:</p></div>
+        <div class="col-12 col-lg-7"><div class="bg-indeed p-4 mt-3 rounded-3"><ul class="text-tertiary text-start mb-0"><li>Pre-arranged notes</li><li>Hidden devices</li><li>Off-camera helpers</li><li>A second computer behind the desk</li></ul></div><img src="img/Room_scan_cheating.png" width="100%" alt="Research framing the remote assessment security challenge" class="img-fluid rounded-2" loading="lazy" /></div>
+      </div></div></div>
+      <div class="container px-vw-5 py-vh-3">
+        <h3>What the market revealed</h3>
+        <p class="text-secondary">Part of our discovery involved exploring the market and benchmarking other assessment providers.
+          We found that room-scanning features were already widely used to improve visibility of the test taker's environment and strengthen confidence in
+          remote assessments.
+          To bring these findings together, I facilitated a workshop with the team to review the competitive landscape, share observations and identify the key
+          insights, opportunities and patterns to influence our approach:</p>
+        <div class="row gx-4">
+          <div class="col-12 col-md-4"><div class="bg-indeed p-4 mt-3 rounded-3 roomscan-market-card"><h4 class="h6">Established approach</h4><p class="text-tertiary mb-0">Providers such as
+            Duolingo English Test use room scanning
+            to capture more of the test environment.</p></div></div>
+          <div class="col-12 col-md-4"><div class="bg-indeed p-4 mt-3 rounded-3 roomscan-market-card"><h4 class="h6">Security often comes at a cost to the
+            candidate</h4><p class="text-tertiary mb-0">Asking candidates to lift and
+              move their laptops to capture different
+              angles.</p></div></div>
+          <div class="col-12 col-md-4"><div class="bg-indeed p-4 mt-3 rounded-3 roomscan-market-card"><h4 class="h6">Repeated attempts = frustration</h4><p class="text-tertiary mb-0">Incomplete or too fast recordings
+            can lead to problems, sometimes requiring candidates to repeat the scan.</p></div></div>
+        </div>
+        
+      </div>
+
+      <div class="bg-black"><div class="container bg-black px-vw-5 py-vh-3 rounded-5 shadow" data-aos="fade"><div class="row gx-5 align-items-center">
+        <div class="col-12 col-md-6"><h3 class="h3 pt-5">Pain points and risks</h3><div class="rounded-5 bg-black p-5 shadow mt-4 PearsonBrand"><p class="fs-6">Taking an online English test can already be anxiety-inducing. A lengthy or demanding room scan risks adding unnecessary pressure, disrupting the experience and negatively affecting how candidates perceive the assessment.
+
+        </p><div class="border-top pt-3 text-secondary small">Goal: Keep the room scan quick, simple and seamlessly integrated into the existing test flow, minimising disruption and additional pressure on test takers.</div></div></div>
+        <div class="col-12 col-md-6"><div class="rounded-5 bg-black p-5 shadow mt-4 PearsonBrand"><p class="fs-6">As cheating methods evolve and competitors advance their security measures, institutions need confidence that test results genuinely reflect candidates’ abilities to stay competitive and maintain trust.</p><div class="border-top pt-3 text-secondary small">Goal: Strengthen market competitiveness and build confidence with institutional partners.</div></div><div class="rounded-5 bg-black p-5 shadow mt-4 PearsonBrand"><p class="fs-6">Proctors need reliable evidence without being overwhelmed by unclear or incomplete information.</p><div class="border-top pt-3 text-secondary small">Goal: Improve review quality and strengthen test security through clearer, more actionable evidence.</div></div></div>
+      </div></div></div>
+      <div class="bg-dark"><div class="container px-vw-5 py-vh-3"><div class="row d-flex align-items-center"><div class="col-12 col-lg-5 text-lg-end"><h3 class="pt-5">From discovery to AI-assisted ideation</h3><p class="text-secondary">With the research findings in place, I explored our own room-scan experience, taking an AI-assisted approach rather than following a traditional wireframe-first process.
+
+        Using Cursor, Pearson’s main AI development tool, I accelerated the journey from ideas to tangible design concepts.
+        
+        Working closely with the Product Manager through regular reviews, we refined the concepts and reached a final prototype within a single sprint.</p></div><div class="col-12 col-lg-7"><img src="img/AI_structure.png" width="100%" alt="AI-assisted ideation and prototyping workflow" class="img-fluid rounded-2" loading="lazy" /></div></div></div></div>
+      <div class="container bg-black px-vw-5 py-vh-3 rounded-5 shadow"><div class="row gx-5 align-items-center"><div class="col-12 col-md-7"><img src="img/RoomScan_testing.png" width="100%" class="mt-4 rounded-3" alt="Room Scan improvements identified during testing" loading="lazy" /></div><div class="col-12 col-md-5"><h3 class="pt-5">Testing and iteration</h3><p class="text-secondary">Through iterative testing, we refined the experience to make the room scan clearer, more intuitive and more forgiving for candidates. Key improvements included:</p>
+<ul class="text-secondary">
+  <li><strong>Clearer instructions:</strong> Helped candidates understand the ideal movement when capturing their surroundings.</li>
+  <li><strong>Pace indicators:</strong> Refined real-time prompts to guide movement and encourage better image capture.</li>
+  <li><strong>Completion preview:</strong> Made it easier to see which areas had been mapped and what was still missing.</li>
+  <li><strong>Feedback and retakes:</strong> Added clear confirmation of successful recordings and options to retry the scan.</li>
+  <li><strong>Edge-case handling:</strong> Early testing helped identify and address potential risks and unexpected scenarios.</li>
+</ul></div></div><div class="table-responsive mt-5">
+  <table id="testing-changes-table" class="table table-dark table-striped table-bordered align-middle mb-0">
+    
+    <thead>
+      <tr><th scope="col">What we saw</th><th scope="col">What we changed</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>“Turn”, “rotate” and “move” were read as different actions.</td><td>Use one verb and one instruction: “Slowly turn around 360° to scan your room. Keep turning until you see your screen again.”</td></tr>
+      <tr><td>Native permission dialogs broke focus.</td><td>Show a primer first to explain why camera and motion sensor access are needed.</td></tr>
+      <tr><td>Auto-start surprised testers, and one wanted control.</td><td>Add a “Start scan” button once the screen is detected, followed by a five-second countdown.</td></tr>
+      <tr><td>Instructions at the top and bottom competed.</td><td>Use one status banner: “Start turning”, then “Keep turning”.</td></tr>
+      <tr><td>Testers weren’t sure their scan was good enough.</td><td>Show a clear completion state and explain retry reasons, such as a scan that is too dark, blurry or incomplete.</td></tr>
+    </tbody>
+  </table>
+</div></div>
+      <div class="container px-vw-5 position-relative" data-aos="fade">
+        <div class="position-absolute w-100 bg-black top-0 start-0 rounded-5"></div>
+        <div class="position-relative bg-cover bg-center">
+          <h3>Wireframes &amp; design</h3>
+          <p class="text-secondary py-vh-2">The final UI screens showcase the Room Scan flow, from permissions and step-by-step instructions to the scan-in-progress experience. Animated graphic elements were created with AI to bring the interfaces to life.</p>
+          <img src="img/Room_Scan_UI1.png" width="100%" height="100%" alt="Room Scan wireframes and Figma mockups" data-aos="fade" loading="lazy" class="rounded-3" />
+          <p class="text-secondary py-vh-2">Finally, candidates receive feedback throughout the scan, with clear confirmation or retry options to guide them through the process.</p>
+          <img src="img/Scan_room_Ui2.png" width="100%" height="100%" alt="Room Scan mobile experience from setup through completion" data-aos="fade" loading="lazy" class="rounded-3" />
+        </div>
+      </div>
+
+      <div class="container bg-black px-vw-5 py-vh-3 rounded-5 shadow"><div class="row"><div class="col-12"><h3 class="pt-5">Functional POC and metrics of success</h3><p class="text-secondary">After multiple iterations, refining our AI-generated prototypes and validating the experience through internal and external testing, we reached a level of confidence that met our acceptance criteria. We then partnered with engineering to turn the selected prototype into a functional proof of concept, reusing as much of the existing code and interactions as possible.</p></div></div><div class="row gx-4 mt-4"><div class="col-12 col-md-4"><div class="bg-indeed p-4 my-4 rounded-3 roomscan-market-card roomscan-metric-card"><img src="img/RS_icon1.png" width="56" height="56" alt="" aria-hidden="true" class="mb-3" /><h4 class="h6">95% completion</h4><p class="text-tertiary mb-0">An average of 103 seconds across 33,000 test takers over a 3 month trial, against a 90% target. The competitor benchmark was 120 seconds.</p></div></div><div class="col-12 col-md-4"><div class="bg-indeed p-4 my-4 rounded-3 roomscan-market-card roomscan-metric-card"><img src="img/RS_icon2.png" width="56" height="56" alt="" aria-hidden="true" class="mb-3" /><h4 class="h6">+20% institutional recognition</h4><p class="text-tertiary mb-0">Supported stronger PTE Express recognition in the US and the Sales team’s efforts to secure new partnerships during Q1.</p></div></div><div class="col-12 col-md-4"><div class="bg-indeed p-4 my-4 rounded-3 roomscan-market-card roomscan-metric-card"><img src="img/RS_icon3.png" width="56" height="56" alt="" aria-hidden="true" class="mb-3" /><h4 class="h6">Strong CSAT results</h4><p class="text-tertiary mb-0">Positive ratings across pre-test and FAQ touchpoints, with no complaints in candidate feedback forms.</p></div></div></div></div>
+      <div class="bg-dark"><div class="container px-vw-5 py-vh-3"><h3>What’s next?</h3><p class="text-secondary">The next step is to evolve Room Scan from an additional layer of visibility into a smarter, more scalable security capability.</p><div class="row gx-5 mt-4"><div class="col-12 col-md-6"><h4 class="h5">Further optimisation</h4><ul class="text-secondary"><li>Explore cross-session background matching for potential proxy testing.</li><li>Consider random mid-test scans for higher-risk sessions.</li><li>Evaluate a progressive web app or native app for Pearson products.</li></ul></div><div class="col-12 col-md-6"><h4 class="h5">AI-enhanced features</h4><ul class="text-secondary"><li>Explore object and people detection using Amazon Rekognition.</li><li>Add checks for finger count, earpieces and smartwatches.</li><li>Prioritise proctor reviews around flagged scans.</li></ul></div></div></div></div>
+<!-- InstanceEndEditable -->
+	<!-- CONTENT -->
+	
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-black border-top border-dark">
+      <div class="container py-vh-4 text-secondary fw-lighter">
+        <div class="row">
+          <div class="col-12 col-lg-5 py-4 text-center text-lg-start">
+            <a
+              class="navbar-brand pe-md-4 fs-4 col-12 col-md-auto text-center"
+              href="index.html">
+              
+              <span class= "h6">Gaspare Frazzitta © 2014-2026</span>
+            </a>
+          </div>
+          <div class="col border-end border-dark">
+            
+          </div>
+          <div class="col border-end border-dark">
+            <span class="h6">Highlights</span>
+            <ul class="nav flex-column">
+              <li class="nav-item">
+                <a href="peekaboo.html" class="link-fancy link-fancy-light">Peekaboo</a>
+              </li>
+              <li class="nav-item">
+                <a href="zego-sense.html" class="link-fancy link-fancy-light">Zego Sense</a>
+              </li>
+
+              <li class="nav-item">
+                <a href="zego-milestones.html" class="link-fancy link-fancy-light">Milestones</a>
+              </li>
+              <li class="nav-item">
+                <a href="tn-relationships.html" class="link-fancy link-fancy-light">TN Address</a>
+              </li>
+              <li class="nav-item">
+                <a href="tn-order-history.html" class="link-fancy link-fancy-light"
+                  >Order History</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="memory-game.html" class="link-fancy link-fancy-light">Memory game</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col">
+            <span class="h6">Find me on</span>
+            <ul class="nav flex-column">
+              <li class="nav-item">
+                <a href="https://uk.linkedin.com/in/gasparefrazzitta" target="new" class="link-fancy link-fancy-light">LinkedIn</a>
+              </li>
+              <li class="nav-item">
+                <a href="https://www.instagram.com/gassssp/" class="link-fancy link-fancy-light" target="new">Instagram</a>
+              </li>
+
+              <li class="nav-item">
+                <a href="https://dribbble.com/Gasp" class="link-fancy link-fancy-light" target="new">Dribbble</a>
+              </li>
+              <li class="nav-item">
+                <a href="https://www.behance.net/gassp" class="link-fancy link-fancy-light" target="new">Behance</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- FOOTER -->
+
+    <!-- SCRIPTS -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 800, // values from 0 to 3000, with step 50ms
+      });
+    </script> 
+	  
+	  <script
+    src="https://code.jquery.com/jquery-3.7.1.slim.min.js"
+    integrity="sha256-kmHvs0B+OpCW5GVHUNjv9rOmY0IvSIRcf7zGUDTDQM8="
+    crossorigin="anonymous"></script>
+
+    <!-- SCRIPTS -->
+  <script>
+      let scrollpos = window.scrollY;
+      const header = document.querySelector(".navbar");
+      const header_height = header.offsetHeight;
+
+      const add_class_on_scroll = () =>
+        header.classList.add("scrolled", "shadow-sm");
+      const remove_class_on_scroll = () =>
+        header.classList.remove("scrolled", "shadow-sm");
+
+      window.addEventListener("scroll", function () {
+        scrollpos = window.scrollY;
+
+        if (scrollpos >= header_height) {
+          add_class_on_scroll();
+        } else {
+          remove_class_on_scroll();
+        }
+
+        console.log(scrollpos);
+      });
+    </script>	  
+	  
+	  <!-- InstanceBeginEditable name="ScriptsRegion" -->
+
+    <!-- InstanceEndEditable -->
+  </body>
+<!-- InstanceEnd --></html>

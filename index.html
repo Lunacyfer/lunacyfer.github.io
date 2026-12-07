@@ -157,28 +157,36 @@ url("fonts/inter-v12-latin-700.woff") format("woff"); /* Chrome 6+, Firefox 3.6+
 
       <!-- BOLD INTRO -->
 
-      <!-- FEATURED SINGLE COLUMN BOX -->
+      <!-- TWO COLUMNS: ROOM SCAN AND PEEKABOO -->
       <div class="bg-black" id="portfolioboxes">
-        <div class="container bg-black px-vw-5 rounded-5 shadow">
-          <div
-            class="card bg-transparent mb-5 scale-card"
-            onclick="window.location.href='peekaboo.html';">
-            <div class="bg-dark shadow rounded-5 p-0 cliccablebox">
-              <img
-                src="img/homepage/Peekaboo.png"
-                width="100%"
-                height="auto"
-                alt="Touchnote project"
-                class="img-fluid rounded-5 no-bottom-radius" />
-              <div class="p-4">
-                <h4>Peekaboo - baby names</h4>
-                <p class="text-tertiary">Mobile app, membership model</p>
+        <div class="container bg-black px-vw-5 py-vh-1 rounded-5 shadow">
+          <div class="row gx-5">
+            <div class="col-12 col-md-6">
+              <div class="card bg-transparent mb-5 scale-card" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Open the Room Scan case study" onclick="showRoomScanPasswordDialog()" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();showRoomScanPasswordDialog();}" data-aos="zoom-in-up">
+                <div class="bg-dark shadow rounded-5 p-0 cliccablebox">
+                  <div class="position-relative"><img src="img/Room_Scan_home.png" width="100%" height="auto" alt="Room Scan prototype" class="img-fluid rounded-5 no-bottom-radius" loading="lazy" /><span class="new-tag">New</span></div>
+                  <div class="p-4">
+                    <h4>Pearson Room Scan</h4>
+                    <p class="text-tertiary">Responsive web security feature</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="card bg-transparent mb-5 scale-card" onclick="window.location.href='peekaboo.html';" data-aos="zoom-in-up">
+                <div class="bg-dark shadow rounded-5 p-0 cliccablebox">
+                  <img src="img/Peekaboo_small.png" width="100%" height="auto" alt="Peekaboo baby names app" class="img-fluid rounded-5 no-bottom-radius" loading="lazy" />
+                  <div class="p-4">
+                    <h4>Peekaboo baby names</h4>
+                    <p class="text-tertiary">Mobile app, membership model</p>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
         </div>
       </div>
-      <!-- FEATURED SINGLE COLUMN BOX -->
+      <!-- TWO COLUMNS: ROOM SCAN AND PEEKABOO -->
 
       <!-- FEATURED SINGLE COLUMN BOX -->
       <div class="bg-black" id="portfolioboxes">
@@ -196,7 +204,7 @@ url("fonts/inter-v12-latin-700.woff") format("woff"); /* Chrome 6+, Firefox 3.6+
                 class="img-fluid rounded-5 no-bottom-radius"
                 loading="lazy" />
               <div class="p-4">
-                <h4>Indeed - Schedule page revamp</h4>
+                <h4>Indeed Schedule page revamp</h4>
                 <p class="text-tertiary">Web portal, B2B Recruiting</p>
               </div>
             </div>
@@ -509,7 +517,31 @@ url("fonts/inter-v12-latin-700.woff") format("woff"); /* Chrome 6+, Firefox 3.6+
     </footer>
     <!-- FOOTER -->
 
-    <!-- SCRIPTS -->
+        <div class="modal fade" id="roomScanPasswordModal" class="roomscan-password-modal" tabindex="-1" aria-labelledby="roomScanPasswordTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content bg-dark text-white border-secondary rounded-4">
+          <div class="modal-header border-secondary">
+            <h2 class="modal-title fs-5" id="roomScanPasswordTitle">This project is protected</h2>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <form id="roomScanPasswordForm">
+            <div class="modal-body">
+              <label for="roomScanPasswordInput" class="form-label">Input password</label>
+              <div class="roomscan-password-field">
+  <input type="password" class="form-control" id="roomScanPasswordInput" autocomplete="current-password" required />
+                
+              </div>
+              <div id="roomScanPasswordError" class="text-danger small mt-2" role="alert" hidden>That password didn’t match. Please try again.</div>
+            </div>
+            <div class="modal-footer border-secondary">
+              <button type="submit" class="btn btn-m btn-outline-light fs-6">Enter</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+<!-- SCRIPTS -->
     <script src="js/bootstrap.bundle.min.js"></script>
     <script src="js/aos.js"></script>
     <script>
@@ -547,6 +579,32 @@ url("fonts/inter-v12-latin-700.woff") format("woff"); /* Chrome 6+, Firefox 3.6+
       });
     </script>	  
 	  
+	      <script>
+      const roomScanPasswordModal = document.getElementById("roomScanPasswordModal");
+      const roomScanPasswordInput = document.getElementById("roomScanPasswordInput");
+      const roomScanPasswordError = document.getElementById("roomScanPasswordError");
+      const roomScanPasswordForm = document.getElementById("roomScanPasswordForm");
+
+      function showRoomScanPasswordDialog() {
+        roomScanPasswordError.hidden = true;
+        roomScanPasswordForm.reset();
+        roomScanPasswordInput.type = "password";
+        bootstrap.Modal.getOrCreateInstance(roomScanPasswordModal).show();
+        roomScanPasswordModal.addEventListener("shown.bs.modal", () => { roomScanPasswordInput.focus(); roomScanPasswordInput.select(); }, { once: true });
+      }
+
+      roomScanPasswordForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (roomScanPasswordInput.value === "Sherlock") {
+          window.location.href = "room-scan.html";
+          return;
+        }
+        roomScanPasswordError.hidden = false;
+        roomScanPasswordInput.focus();
+        roomScanPasswordInput.select();
+      });
+    </script>
+
 	  <!-- InstanceBeginEditable name="ScriptsRegion" -->
     <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
     <!-- InstanceEndEditable -->
