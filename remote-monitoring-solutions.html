@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html class="h-100" lang="en"><!-- InstanceBegin template="/Templates/MainTemplate.dwt" codeOutsideHTMLIsLocked="false" -->
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,shrink-to-fit=no" />
+    <meta name="description" content="Remote Monitoring Service UX design walkthrough: a test taker overlay and reviewer dashboard, shaped through flow mapping, prototyping and usability testing.">
+	   <meta name="keywords" content="Senior UX/UI Designer, UX/UI Design Portfolio, User Experience Design, User Interface Design, Product Design, UI/UX Designer Portfolio, Interaction Design, Usability Expert, Web Design Projects, Mobile App Design, User-Centered Design, Information Architecture, Wireframing, Prototyping, User Research, Design Thinking, Responsive Web Design, Usability Testing, Mobile UI Design, Graphic Design Portfolio, London designer, UX designer London">
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="img/apple-touch-icon.png" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="img/favicon-32x32.png" />
+    <link
+      rel="icon"
+{"path":"/tauri/Users/gasp/Documents/Gasp web 2023/remote-monitoring-solutions.html"}      type="image/png"
+      sizes="16x16"
+      href="img/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="img/favicon.png" />
+    <meta name="author" content="Gaspare Frazzitta" />
+    <meta name="generator" content="brain" />
+    <meta name="HandheldFriendly" content="true" />
+    <!-- InstanceBeginEditable name="doctitle" -->
+    <title>Gaspare Frazzitta Portfolio | Remote Monitoring Solutions</title>
+    <!-- InstanceEndEditable -->
+    <link rel="stylesheet" href="css/theme.css" />
+
+    <style>
+      /* inter-300 - latin */
+      @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 300;
+        font-display: swap;
+        src: local(""), url("fonts/inter-v12-latin-300.woff2") format("woff2"),
+url("fonts/inter-v12-latin-300.woff") format("woff"); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+      }
+
+      /* inter-400 - latin */
+      @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: local(""),
+url("fonts/inter-v12-latin-regular.woff2") format("woff2"),
+url("fonts/inter-v12-latin-regular.woff") format("woff"); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+      }
+
+      @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+        src: local(""), url("fonts/inter-v12-latin-500.woff2") format("woff2"),
+url("fonts/inter-v12-latin-500.woff") format("woff"); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+      }
+      @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: local(""), url("fonts/inter-v12-latin-700.woff2") format("woff2"),
+url("fonts/inter-v12-latin-700.woff") format("woff"); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+      }
+    </style>
+  <!-- InstanceBeginEditable name="head" -->
+    <!-- InstanceEndEditable -->
+  </head>
+
+  <body
+    class="bg-black text-white mt-0"
+    data-bs-spy="scroll"
+    data-bs-target="#navScroll">
+    <nav
+      id="navScroll"
+      class="navbar navbar-dark bg-black fixed-top px-vw-5"
+      tabindex="0">
+      <div class="container">
+        <a
+          class="navbar-brand pe-md-4 fs-4 col-12 col-md-auto text-center"
+          href="index.html">
+          <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 20 20" height="30" width="30" style="enable-background:new 0 0 20 20;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#E8E73E;}
+</style>
+<path class="st0" d="M16.6,13.1l0.6-4.7l0,0c0.1-0.4,0.1-0.7,0.1-1.1c0-3.8-3.1-7-7-7s-7,3.1-7,7c0,0.3,0,0.5,0,0.8l0,0
+	c0,0,0,0.8,0.4,2.1c-0.6,0.5-1.4,1.3-0.8,2.3c0.3,0.6,1.1,0.5,1.7,0.3c1.6,3.3,5,7,12.6,6.8l-0.2-0.9C16.6,16.9,16.4,15,16.6,13.1z
+	 M12.9,3.3c0.5,0,0.9,0.5,0.9,1.2s-0.4,1.2-0.9,1.2s-0.9-0.5-0.9-1.2S12.3,3.3,12.9,3.3z M6.6,5.6C6.1,5.6,5.7,5,5.7,4.4
+	s0.4-1.2,0.9-1.2s0.9,0.5,0.9,1.2S7.1,5.6,6.6,5.6z M9.8,8.5c-0.8,0-1.5-0.9-1.5-2S9,5.3,9.8,5.3c0.8,0,1.5,0,1.5,1.1
+	S10.6,8.5,9.8,8.5z M11.2,12.2c-0.7-1.4,1.2-2.6,1.2-2.6c-1.2,1.4-0.7,2.2-0.1,2.5c0.6,0.3,2.2-0.6,2.2-0.6S12.2,14.3,11.2,12.2z"/>
+</svg>
+          <span class="ms-md-1 mt-1 fw-bolder me-md-5">Gasp UX Design</span>
+        </a>
+
+        <ul
+          class="navbar-nav mx-auto mb-2 mb-lg-0 list-group list-group-horizontal">
+          <li class="nav-item">
+            <a class="nav-link fs-6" href="index.html#portfolioboxes" aria-label="Homepage">
+              Portfolio
+            </a>
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link fs-6"
+              href="about.html"
+              aria-label="About me page">
+              About me
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <!-- TOP MARGIN BOX -->
+      <div class="py-vh-3"></div>
+      <!-- TOP MARGIN BOX -->
+
+		
+	<!-- CONTENT -->
+	<!-- InstanceBeginEditable name="PageContent" -->
+      <!-- FULL WIDTH TITLE -->
+      <div class="container px-vw-5 position-relative mb-5" data-aos="fade">
+        <div class="position-absolute w-100 bg-black top-0 start-0"></div>
+        <div class="pt-0 mt-5" data-aos="fade">
+          <span class="h5 text-secondary fw-lighter">Pearson · Remote Monitoring Service</span>
+          <h2 class="display-4">Remote Monitoring Solutions</h2>
+        </div>
+      </div>
+      <!-- FULL WIDTH TITLE -->
+
+      <!-- PROJECT INTRO -->
+      <div class="container px-vw-5 position-relative" data-aos="fade">
+        <div class="position-absolute w-100 bg-black top-0 start-0"></div>
+        <div class="row d-flex align-items-center">
+          <div class="col-12 col-lg-7 text-lg-end" data-aos="fade-right">
+            <!-- Reusable card video: swap the source and poster to reuse this treatment. -->
+            <video class="img-fluid rounded-5 portfolio-card-video" src="img/video01.mov" autoplay muted loop playsinline preload="auto" poster="img/remote-monitoring-dashboard-overview.png" aria-label="Remote Monitoring project video">
+              Your browser does not support inline video.
+            </video>
+          </div>
+          <div class="col-12 col-lg-5" data-aos="fade">
+            <h3 class="pt-5">The project</h3>
+            <p class="text-tertiary">Versant by Pearson is an enterprise assessment portfolio offering online English proficiency tests, ranging from 10 min speaking and listening assessments to 1h, 4 skills tests with advanced security and monitoring features. It also provides services for managing test performance, security flags and certified results. Customers needed greater visibility and control over their test inventories and assessment reviews. This project addressed that need through a standalone solution that sits alongside the tests, capturing test-taker interactions throughout the exam and giving institutions greater transparency over assessment reviews.</p>
+            <p class="text-tertiary">The solution was eventually scaled across Pearson's wider testing portfolio, helping secure major clients such as Palladium and Amazon. It contributed to a 57% year-on-year increase in test delivery and 86% revenue growth.</p>
+          </div>
+        </div>
+      </div>
+      <!-- PROJECT INTRO -->
+
+      <!-- WHAT THE MARKET REVEALED -->
+      <div class="container px-vw-5 py-vh-3">
+        <h3>Who we design for</h3>
+        <p class="text-secondary">Versant operates through three key personas, each playing a different role in the assessment journey:</p>
+        <div class="row gx-4">
+          <div class="col-12 col-md-4">
+            <div class="bg-indeed p-4 mt-3 rounded-3 market-insight-card">
+              <h4 class="h6">Clients</h4>
+              <p class="text-tertiary mb-0">Organisations that purchase Versant assessment solutions through Pearson's Sales team and use them to assess their candidates.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="bg-indeed p-4 mt-3 rounded-3 market-insight-card">
+              <h4 class="h6">Client Admins</h4>
+              <p class="text-tertiary mb-0">Individuals within client organisations who use Versant's platform to distribute tests, manage test allocations and monitor assessment activity.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="bg-indeed p-4 mt-3 rounded-3 market-insight-card">
+              <h4 class="h6">Test Takers</h4>
+              <p class="text-tertiary mb-0">The end users who take the English proficiency assessments, completing their tests remotely.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- WHAT THE MARKET REVEALED -->
+
+      <!-- CHALLENGE -->
+      <div class="bg-dark">
+        <div class="container px-vw-5 py-vh-3">
+          <div class="row d-flex align-items-center">
+            <div class="col-12 col-lg-5 text-lg-end" data-aos="fade-right">
+              <h3 class="pt-5">Discovery</h3>
+              <p class="text-tertiary">As a B2B business, Versant's roadmap is often shaped by client opportunities. Our Sales team identified the need for a remote monitoring solution that could be deployed across a client's entire bank of tests, regardless of the assessment type.
+
+The challenge was to create a <b>versatile, standalone solution that could integrate with any client digital assessment, </b> capture and record test-taker activity, and provide clients with a dedicated way to review recordings and assess test security.
+
+To explore this opportunity, I partnered with our Product Manager and a fellow Product Designer to run a discovery workshop, mapping the needs of each persona and defining the initial experience requirements.</p>
+            </div>
+            <div class="col-12 col-lg-7" data-aos="fade">
+              <div class="bg-black p-5 rounded-4 mt-4">
+                <h4 class="h6">For test takers</h4>
+                <p class="text-tertiary">Create a clear, low-friction monitoring experience that integrates naturally into the existing test journey, regardless of which assessment they are taking.</p>
+                <div class="border-top border-secondary my-4"></div>
+                <h4 class="h6">For client admins</h4>
+                <p class="text-tertiary mb-0">Extend our existing ScoreKeeper platform with the ability to review recorded test sessions, assess potential security concerns and determine whether an assessment result can be trusted.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- CHALLENGE -->
+
+      <!-- PROTOTYPES -->
+      <div class="bg-black">
+        <div class="container px-vw-5 py-vh-3">
+          <h3>The Solution</h3>
+          <p class="text-secondary py-vh-2">Here's the solution we ultimately designed and shipped:</p>
+          <div class="row gx-5 align-items-start">
+            <div class="col-12 col-lg-6">
+              <h4 class="h5">Remote Monitoring Overlay</h4>
+              <p class="text-secondary">For the test takers, it discreetly tracks the test experience during their sessions.</p>
+              <img src="img/remote-monitoring-overlay-prototype.png" width="100%" height="auto" alt="Consent screen prototype for the Remote Monitoring Overlay" class="img-fluid rounded-3" loading="lazy" />
+            </div>
+            <div class="col-12 col-lg-6 mt-5 mt-lg-0">
+              <h4 class="h5">Remote Monitoring Dashboard</h4>
+              <p class="text-secondary">It lets reviewers exhamine the recordings & AI glagged instances</p>
+              <img src="img/remote-monitoring-dashboard-prototype.png" width="100%" height="auto" alt="Remote Monitoring Dashboard prototype showing session review tools" class="img-fluid rounded-3" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- PROTOTYPES -->
+
+      <!-- DASHBOARD TESTING -->
+      <div class="bg-dark">
+        <div class="container px-vw-5 py-vh-3">
+          <div class="row d-flex align-items-center">
+            <div class="col-12 col-lg-5 text-lg-end" data-aos="fade-right">
+              <h3 class="pt-5">Mapping the Test Taker experience:</h3>
+              <p class="text-secondary">Working closely with the Product Manager, I facilitated a workshop to map out the potential user flows for both test takers and client administrators. This helped us translate the opportunity into an initial set of product requirements, while identifying key questions that needed further exploration through internal and client research.</p>
+              
+            </div>
+            <div class="col-12 col-lg-7" data-aos="fade">
+              <img src="img/RM_workshops.jpg" width="100%" height="auto" alt="Dashboard usability findings, confusion areas and enhancement opportunities" class="img-fluid rounded-3" loading="lazy" />
+            </div>
+          </div>
+          
+          <div class="row gx-5 mt-4">
+            <div class="col-12 col-md-6">
+              <div class="col-12 bg-black p-5 mt-3 rounded-4">
+                <h4 class="h6">What was defined as must have</h4>
+                <ul class="text-tertiary mb-0">
+                  <li><span class="fw-semibold">Recording consent:</span> Clear consent form explaining recording terms.</li>
+                  <li><span class="fw-semibold">Monitoring setup:</span> System checks and selfie capture for identity verification.</li>
+                  <li><span class="fw-semibold">Recording awareness:</span> Recording indicators and out-of-frame alerts.</li>
+                  <li><span class="fw-semibold">Review dashboard:</span> Session playback with AI-assisted security flags.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="col-12 bg-black p-5 mt-3 rounded-4">
+                <h4 class="h6">What needed to be validate</h4>
+                <p class="text-tertiary">We also identified several scenarios that could influence the experience and required further validation:</p>
+                <ul class="text-tertiary mb-0">
+                  <li>How should we guide test takers back into the camera frame when they move out of view?</li>
+                  <li>What happens if a test taker takes a break and resumes their assessment later?</li>
+                  <li>How many times can a test be restarted, and how would this affect the monitoring and recording experience?</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- DASHBOARD TESTING -->
+
+      <!-- SHAPING ADMIN EXPERIENCE -->
+      <div class="bg-dark">
+        <div class="container px-vw-5 py-vh-3">
+          <div class="row d-flex align-items-center">
+            <div class="col-12 col-lg-5 text-lg-end" data-aos="fade-right">
+              <h3 class="pt-5">Shaping the admin experience</h3>
+              <p class="text-secondary">For the Admin Portal, the main goal was to integrate Pearson's AI-powered security flags into the test recordings and translate them into meaningful, actionable insights for administrators.</p>
+              <p class="text-secondary">I organised conversations with clients to understand their expectations and identify what they needed to make informed decisions when assessing whether a test result should pass or be marked as suspicious.</p>
+            </div>
+            <div class="col-12 col-lg-7" data-aos="fade-right">
+              <div class="bg-indeed p-5 mt-3 rounded-4">
+                <h4 class="h6">Based on these discussions, I defined three core requirements for the dashboard:</h4>
+                <ul class="text-tertiary text-start mb-0">
+                  <li><span class="fw-semibold">Full session playback:</span> A video player allowing administrators to watch the complete recorded session.</li>
+                  <li><span class="fw-semibold">Overall session assessment:</span> A summary of the AI-detected flags, providing an initial indication of potential security concerns while leaving the final decision to the administrator.</li>
+                  <li><span class="fw-semibold">Detailed flag review:</span> A more granular view of detected flags, organised by severity and linked to relevant video clips, with frame-by-frame playback for closer inspection.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-12 mt-5">
+              <img src="img/rms_admin_wires.png" width="100%" height="auto" alt="Annotated admin dashboard wireframes for session playback, AI flags and reviewer decisions" class="img-fluid rounded-2 no-top-radius" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- SHAPING ADMIN EXPERIENCE -->
+
+      <!-- THE FUNCTIONALITY -->
+      <div class="container px-vw-5 py-vh-5">
+        <div class="row d-flex align-items-center">
+          <div class="col-12 col-lg-7 text-lg-end" data-aos="fade-right">
+            <h3 class="pt-5">Prototyping with AI</h3>
+            <p class="text-secondary">I translated the mapped user journeys into realistic prototypes using Claude. By combining Pearson's design system and tone of voice skills, I quickly moved to test interactions, validate design decisions and explore edge cases before development.</p>
+            <img src="img/rms_admin_wires.png" width="100%" height="auto" alt="Annotated admin dashboard wireframes for session playback, AI flags and reviewer decisions" class="img-fluid rounded-2 no-top-radius" loading="lazy" />
+          </div>
+          <div class="col-12 col-lg-5" data-aos="fade">
+            <h3 class="h6">Balancing automation and user controls</h3>
+            <p class="text-tertiary">Testing in a real browser helped distinguish between background system checks and interactions requiring user input, ensuring permissions were handled clearly without adding unnecessary friction.</p>
+            <div class="border-top border-secondary pt-5 mt-5"></div>
+            <h3 class="h6">Surfacing all the paths</h3>
+            <p class="text-tertiary">Prototyping in a real browser exposed unhappy paths, including denied camera access and failed device checks. I designed clear recovery steps to help users resolve issues and continue their assessment.</p>
+            <div class="border-top border-secondary pt-5 mt-5"></div>
+            <h3 class="h6">Bridging design and engineering</h3>
+            <p class="text-tertiary">AI led prototyping also enabled early collaboration with PMs and Engineers, sparking discussions around technical capabilities, challenging assumptions and exploring trade offs between user experience and implementation constraints.</p>
+          </div>
+        </div>
+      </div>
+      <!-- THE FUNCTIONALITY -->
+
+      <!-- INSIGHTS -->
+      <div class="bg-dark">
+        <div class="container px-vw-5 py-vh-2">
+          <h3 class="pt-5">Validating the monitor experience</h3>
+          
+          <div class="container rounded-5 mt-4">
+            <div class="row gx-5">
+              <div class="col-12 col-md-6">
+                <div class="col-12 bg-black p-5">
+                  <h3 class="h6">Alert pop-up proposal:</h3>
+                  <p class="text-tertiary mb-0">90% noticed the recording, but participants found it distracting as it interrupted the assessment experience.</p>
+                </div>
+                <div class="py-vh-3">
+                  <img src="img/remote-monitoring-overlay-awareness.png" width="100%" height="auto" alt="Alert and banner comparison for awareness of session recording" class="img-fluid rounded-5 no-top-radius" loading="lazy" />
+                </div>
+              </div>
+              <div class="col-12 col-md-6">
+                <div class="col-12 bg-black p-5">
+                  <h3 class="h6">Persistent banner proposal:</h3>
+                  <p class="text-tertiary mb-0">Less intrusive and didn't interfere with the test, but only 75% noticed the recording indicator.</p>
+                </div>
+                <div class="py-vh-3">
+                  <img src="img/remote-monitoring-dashboard-findings.png" width="100%" height="auto" alt="Dashboard review findings and opportunities to improve clarity" class="img-fluid rounded-5 no-top-radius" loading="lazy" />
+                </div>
+                <p class="pb-4 text-secondary">Rather than interrupting the assessment, we opted for a less intrusive, persistent recording indicator, combining the banner with a subtle animation. This offered a better balance between keeping test takers informed and allowing them to focus on their assessment.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- INSIGHTS -->
+
+      <!-- DASHBOARD EXPERIENCE VALIDATION -->
+      <div class="bg-black">
+        <div class="container px-vw-5 py-vh-3">
+          <div class="row gx-5 align-items-center">
+            <div class="col-12 col-lg-7">
+              <h3>Validating the dashboard experience</h3>
+              
+              <p class="text-secondary">I created an E2E  prototype and tested it through an unmoderated study on UserTesting.com with <strong>6 participants from Palladium</strong>.</p>
+              <p class="text-secondary mb-0">The study explored how easily reviewers could navigate recordings, understand AI flags, investigate suspicious activity and submit their decisions.</p>
+            </div>
+            <div class="col-12 col-lg-5 mt-4 mt-lg-0">
+              <div class="bg-dark p-5 rounded-4 text-center">
+                <p class="text-secondary mb-2">Unmoderated usability study</p>
+                <h3 class="display-4 mb-2">6</h3>
+                <p class="text-tertiary mb-0">participants from Palladium</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-5">
+            <h3>Study objectives</h3>
+            <div class="row gx-4">
+              <div class="col-12 col-md-4">
+                <div class="bg-dark p-4 mt-3 rounded-4 h-100">
+                  <h4 class="h6">Navigation &amp; discoverability</h4>
+                  <p class="text-tertiary mb-0">Could reviewers intuitively find the information and tools they needed?</p>
+                </div>
+              </div>
+              <div class="col-12 col-md-4">
+                <div class="bg-dark p-4 mt-3 rounded-4 h-100">
+                  <h4 class="h6">Interpreting AI flags</h4>
+                  <p class="text-tertiary mb-0">Did severity levels and flagged events provide enough context to support their decisions?</p>
+                </div>
+              </div>
+              <div class="col-12 col-md-4">
+                <div class="bg-dark p-4 mt-3 rounded-4 h-100">
+                  <h4 class="h6">Review workflow</h4>
+                  <p class="text-tertiary mb-0">Could reviewers move between recordings, investigate flagged frames and confidently submit their assessment?</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row gx-5 mt-5 align-items-center">
+            <div class="col-12 col-lg-7">
+              <h3>Key takeaways</h3>
+              
+              <p class="text-secondary">Participants responded positively overall, particularly valuing the filters, AI flag summaries and session timeline for navigating recordings and identifying potential issues.</p>
+              <div class="bg-indeed p-5 mt-3 rounded-4">
+                <h4 class="h6">However, some friction emerged:</h4>
+                <ul class="text-tertiary text-start mb-0">
+                  <li>Some participants felt overwhelmed by the amount of information presented.</li>
+                  <li>The interaction between AI flag tiles and event filtering wasn't immediately obvious.</li>
+                  <li>Severity levels lacked clarity, making it difficult to understand the significance of individual flags.</li>
+                  <li>Unclear terminology around the final decision caused some hesitation when submitting a review.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-12 col-lg-5 mt-4 mt-lg-0">
+              <img src="img/remote-monitoring-dashboard-summary.png" width="100%" height="auto" alt="Dashboard usability study summary showing positive feedback and friction points" class="img-fluid rounded-4" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="mt-5">
+            <h3>Shaping the final design</h3>
+            <p class="text-secondary">The findings highlighted opportunities to make the review process clearer and more efficient. I used these insights to define a set of UX refinements, shaping the dashboard around the needs of the people responsible for making the final assessment:</p>
+            <div class="row gx-4 gy-4">
+              <div class="col-12 col-md-6">
+                <div class="bg-dark p-4 rounded-4 h-100">
+                  <h4 class="h6">Clarify terminology</h4>
+                  <p class="text-tertiary mb-0">Rename ambiguous labels such as “Number of resumes” to “Test restarts”.</p>
+                </div>
+              </div>
+              <div class="col-12 col-md-6">
+                <div class="bg-dark p-4 rounded-4 h-100">
+                  <h4 class="h6">Reduce unnecessary scrolling</h4>
+                  <p class="text-tertiary mb-0">Bring flagged events closer to video playback, making investigation easier.</p>
+                </div>
+              </div>
+              <div class="col-12 col-md-6">
+                <div class="bg-dark p-4 rounded-4 h-100">
+                  <h4 class="h6">Clarify the primary action</h4>
+                  <p class="text-tertiary mb-0">Replace “Complete Review” with “Submit Decision” to better communicate the outcome.</p>
+                </div>
+              </div>
+              <div class="col-12 col-md-6">
+                <div class="bg-dark p-4 rounded-4 h-100">
+                  <h4 class="h6">Improve onboarding</h4>
+                  <p class="text-tertiary mb-0">Introduce clearer guidance and a more structured overview of the session before reviewers begin their investigation.</p>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+      <!-- DASHBOARD EXPERIENCE VALIDATION -->
+
+      <!-- InstanceEndEditable -->
+	<!-- CONTENT -->
+	
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-black border-top border-dark">
+      <div class="container py-vh-4 text-secondary fw-lighter">
+        <div class="row">
+          <div class="col-12 col-lg-5 py-4 text-center text-lg-start">
+            <a
+              class="navbar-brand pe-md-4 fs-4 col-12 col-md-auto text-center"
+              href="index.html">
+              
+              <span class= "h6">Gaspare Frazzitta © 2014-2026</span>
+            </a>
+          </div>
+          <div class="col border-end border-dark">
+            
+          </div>
+          <div class="col border-end border-dark">
+            <span class="h6">Highlights</span>
+            <ul class="nav flex-column">
+              <li class="nav-item">
+                <a href="peekaboo.html" class="link-fancy link-fancy-light">Peekaboo</a>
+              </li>
+              <li class="nav-item">
+                <a href="zego-sense.html" class="link-fancy link-fancy-light">Zego Sense</a>
+              </li>
+
+              <li class="nav-item">
+                <a href="zego-milestones.html" class="link-fancy link-fancy-light">Milestones</a>
+              </li>
+              <li class="nav-item">
+                <a href="tn-relationships.html" class="link-fancy link-fancy-light">TN Address</a>
+              </li>
+              <li class="nav-item">
+                <a href="tn-order-history.html" class="link-fancy link-fancy-light"
+                  >Order History</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="memory-game.html" class="link-fancy link-fancy-light">Memory game</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col">
+            <span class="h6">Find me on</span>
+            <ul class="nav flex-column">
+              <li class="nav-item">
+                <a href="https://uk.linkedin.com/in/gasparefrazzitta" target="new" class="link-fancy link-fancy-light">LinkedIn</a>
+              </li>
+              <li class="nav-item">
+                <a href="https://www.instagram.com/gassssp/" class="link-fancy link-fancy-light" target="new">Instagram</a>
+              </li>
+
+              <li class="nav-item">
+                <a href="https://dribbble.com/Gasp" class="link-fancy link-fancy-light" target="new">Dribbble</a>
+              </li>
+              <li class="nav-item">
+                <a href="https://www.behance.net/gassp" class="link-fancy link-fancy-light" target="new">Behance</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- FOOTER -->
+
+    <!-- SCRIPTS -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 800, // values from 0 to 3000, with step 50ms
+      });
+    </script> 
+	  
+	  <script
+    src="https://code.jquery.com/jquery-3.7.1.slim.min.js"
+    integrity="sha256-kmHvs0B+OpCW5GVHUNjv9rOmY0IvSIRcf7zGUDTDQM8="
+    crossorigin="anonymous"></script>
+
+    <!-- SCRIPTS -->
+  <script>
+      let scrollpos = window.scrollY;
+      const header = document.querySelector(".navbar");
+      const header_height = header.offsetHeight;
+
+      const add_class_on_scroll = () =>
+        header.classList.add("scrolled", "shadow-sm");
+      const remove_class_on_scroll = () =>
+        header.classList.remove("scrolled", "shadow-sm");
+
+      window.addEventListener("scroll", function () {
+        scrollpos = window.scrollY;
+
+        if (scrollpos >= header_height) {
+          add_class_on_scroll();
+        } else {
+          remove_class_on_scroll();
+        }
+
+        console.log(scrollpos);
+      });
+    </script>	  
+	  
+	  <!-- InstanceBeginEditable name="ScriptsRegion" -->
+
+    <!-- InstanceEndEditable -->
+  </body>
+<!-- InstanceEnd --></html>

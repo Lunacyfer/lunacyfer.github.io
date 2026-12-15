@@ -665,6 +665,37 @@ progress {
   height: auto;
 }
 
+/* Reusable responsive video media for portfolio cards and project pages. */
+.portfolio-card-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Three-column market insight cards used in case study sections. */
+.market-insight-card {
+  height: auto;
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 0.5rem;
+}
+
+.market-insight-card p {
+  max-width: 34ch;
+}
+
+@media (max-width: 767.98px) {
+  .market-insight-card {
+    height: auto;
+    min-height: 220px;
+  }
+}
+
 .img-thumbnail {
   padding: 0.25rem;
   background-color: #fff;
@@ -8572,7 +8603,7 @@ fieldset:disabled .btn {
 
 .text-tertiary {
   --bs-text-opacity: 1;
-  font-size: 1rem;
+  font-size: 1.1rem;
   color: rgba(var(--bs-secondary-rgb), var(--bs-text-opacity)) !important;
 }
 
