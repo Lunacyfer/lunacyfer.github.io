@@ -68,6 +68,9 @@ url("fonts/inter-v12-latin-500.woff") format("woff"); /* Chrome 6+, Firefox 3.6+
         src: local(""), url("fonts/inter-v12-latin-700.woff2") format("woff2"),
 url("fonts/inter-v12-latin-700.woff") format("woff"); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
       }
+      .rms-final-design-card {
+        background-color: #202020 !important;
+      }
     </style>
   <!-- InstanceBeginEditable name="head" -->
     <!-- InstanceEndEditable -->
@@ -216,14 +219,14 @@ To explore this opportunity, I partnered with our Product Manager and a fellow P
           <div class="row gx-5 align-items-start">
             <div class="col-12 col-lg-6">
               <h4 class="h5">Remote Monitoring Overlay</h4>
-              <p class="text-secondary">For the test takers, it discreetly tracks the test experience during their sessions.</p>
+              <p class="text-secondary">For test takers, it discreetly monitors their assessment session.</p>
               <video class="img-fluid rounded-3 portfolio-card-video" autoplay muted loop playsinline preload="auto" poster="img/remote-monitoring-overlay-prototype.png" aria-label="Remote Monitoring Overlay prototype video">
                 <source src="img/RMS_overlay.mp4" type="video/mp4" />
               </video>
             </div>
             <div class="col-12 col-lg-6 mt-5 mt-lg-0">
               <h4 class="h5">Remote Monitoring Dashboard</h4>
-              <p class="text-secondary">It lets reviewers exhamine the recordings & AI glagged instances</p>
+              <p class="text-secondary">It lets admins exhamine the recordings & AI glagged instances</p>
               <video class="img-fluid rounded-3 portfolio-card-video" autoplay muted loop playsinline preload="auto" poster="img/remote-monitoring-dashboard-prototype.png" aria-label="Remote Monitoring Dashboard prototype video">
                 <source src="img/RMS_dashboard.mp4" type="video/mp4" />
               </video>
@@ -337,7 +340,7 @@ To explore this opportunity, I partnered with our Product Manager and a fellow P
                   <p class="text-tertiary mb-0">90% noticed the recording, but participants found it distracting as it interrupted the assessment experience.</p>
                 </div>
                 <div class="py-vh-3">
-                  <img src="img/remote-monitoring-overlay-awareness.png" width="100%" height="auto" alt="Alert and banner comparison for awareness of session recording" class="img-fluid rounded-5 no-top-radius" loading="lazy" />
+                  <img src="img/RMS_popup.png" width="100%" height="auto" alt="Alert and banner comparison for awareness of session recording" class="img-fluid rounded-3" loading="lazy" />
                 </div>
               </div>
               <div class="col-12 col-md-6">
@@ -346,7 +349,7 @@ To explore this opportunity, I partnered with our Product Manager and a fellow P
                   <p class="text-tertiary mb-0">Less intrusive and didn't interfere with the test, but only 75% noticed the recording indicator.</p>
                 </div>
                 <div class="py-vh-3">
-                  <img src="img/remote-monitoring-dashboard-findings.png" width="100%" height="auto" alt="Dashboard review findings and opportunities to improve clarity" class="img-fluid rounded-5 no-top-radius" loading="lazy" />
+                  <img src="img/RMS_banner.png" width="100%" height="auto" alt="Dashboard review findings and opportunities to improve clarity" class="img-fluid rounded-3" loading="lazy" />
                 </div>
                 <p class="pb-4 text-secondary">Rather than interrupting the assessment, we opted for a less intrusive, persistent recording indicator, combining the banner with a subtle animation. This offered a better balance between keeping test takers informed and allowing them to focus on their assessment.</p>
               </div>
@@ -367,11 +370,9 @@ To explore this opportunity, I partnered with our Product Manager and a fellow P
               <p class="text-secondary mb-0">The study explored how easily reviewers could navigate recordings, understand AI flags, investigate suspicious activity and submit their decisions.</p>
             </div>
             <div class="col-12 col-lg-5 mt-4 mt-lg-0">
-              <div class="bg-dark p-5 rounded-4 text-center">
-                <p class="text-secondary mb-2">Unmoderated usability study</p>
-                <h3 class="display-4 mb-2">6</h3>
-                <p class="text-tertiary mb-0">participants from Palladium</p>
-              </div>
+              <video class="img-fluid rounded-4 portfolio-card-video" src="img/RMS_usertesting.mov" autoplay muted loop playsinline preload="auto" aria-label="Remote Monitoring dashboard usability testing video">
+                Your browser does not support inline video.
+              </video>
             </div>
           </div>
 
@@ -379,19 +380,19 @@ To explore this opportunity, I partnered with our Product Manager and a fellow P
             <h3>Study objectives</h3>
             <div class="row gx-4 gy-4">
               <div class="col-12 col-md-4">
-                <div class="bg-dark p-4 rounded-4 h-100">
+                <div class="PearsonBrand p-4 rounded-4 h-100">
                   <h4 class="h6">Navigation &amp; discoverability</h4>
                   <p class="text-tertiary mb-0">Could reviewers intuitively find the information and tools they needed?</p>
                 </div>
               </div>
               <div class="col-12 col-md-4">
-                <div class="bg-dark p-4 rounded-4 h-100">
+                <div class="PearsonBrand p-4 rounded-4 h-100">
                   <h4 class="h6">Interpreting AI flags</h4>
                   <p class="text-tertiary mb-0">Did severity levels and flagged events provide enough context to support their decisions?</p>
                 </div>
               </div>
               <div class="col-12 col-md-4">
-                <div class="bg-dark p-4 rounded-4 h-100">
+                <div class="PearsonBrand p-4 rounded-4 h-100">
                   <h4 class="h6">Review workflow</h4>
                   <p class="text-tertiary mb-0">Could reviewers move between recordings, investigate flagged frames and confidently submit their assessment?</p>
                 </div>
@@ -403,19 +404,10 @@ To explore this opportunity, I partnered with our Product Manager and a fellow P
             <div class="col-12 col-lg-7">
               <h3>Key takeaways</h3>
               
-              <p class="text-secondary">Participants responded positively overall, particularly valuing the filters, AI flag summaries and session timeline for navigating recordings and identifying potential issues.</p>
-              <div class="bg-indeed p-5 mt-3 rounded-4">
-                <h4 class="h6">However, some friction emerged:</h4>
-                <ul class="text-tertiary text-start mb-0">
-                  <li>Some participants felt overwhelmed by the amount of information presented.</li>
-                  <li>The interaction between AI flag tiles and event filtering wasn't immediately obvious.</li>
-                  <li>Severity levels lacked clarity, making it difficult to understand the significance of individual flags.</li>
-                  <li>Unclear terminology around the final decision caused some hesitation when submitting a review.</li>
-                </ul>
-              </div>
+              <p class="text-secondary">Participants responded positively to the filters, AI flag summaries and session timeline, which helped them navigate recordings and identify potential issues. Testing also revealed some friction around information overload, unclear interactions between flags and filters, severity levels, and final decision terminology.</p>
             </div>
             <div class="col-12 col-lg-5 mt-4 mt-lg-0">
-              <img src="img/remote-monitoring-dashboard-summary.png" width="100%" height="auto" alt="Dashboard usability study summary showing positive feedback and friction points" class="img-fluid rounded-4" loading="lazy" />
+              <img src="img/RMS_usertesting_insights.png" width="100%" height="auto" alt="Dashboard usability study summary showing positive feedback and friction points" class="img-fluid rounded-4" loading="lazy" />
             </div>
           </div>
 
@@ -424,25 +416,25 @@ To explore this opportunity, I partnered with our Product Manager and a fellow P
             <p class="text-secondary">The findings informed the UX refinements we implemented in the final dashboard, making the review process clearer and more efficient while better supporting admins in making the final assessment:</p>
             <div class="row gx-4 gy-4">
               <div class="col-12 col-md-6">
-                <div class="bg-dark p-4 rounded-4 h-100">
+                <div class="rms-final-design-card p-4 rounded-4 h-100">
                   <h4 class="h6">Clarify terminology</h4>
                   <p class="text-tertiary mb-0">Rename ambiguous labels such as “Number of resumes” to “Test restarts”.</p>
                 </div>
               </div>
               <div class="col-12 col-md-6">
-                <div class="bg-dark p-4 rounded-4 h-100">
+                <div class="rms-final-design-card p-4 rounded-4 h-100">
                   <h4 class="h6">Reduce unnecessary scrolling</h4>
                   <p class="text-tertiary mb-0">Bring flagged events closer to video playback, making investigation easier.</p>
                 </div>
               </div>
               <div class="col-12 col-md-6">
-                <div class="bg-dark p-4 rounded-4 h-100">
+                <div class="rms-final-design-card p-4 rounded-4 h-100">
                   <h4 class="h6">Clarify the primary action</h4>
                   <p class="text-tertiary mb-0">Replace “Complete Review” with “Submit Decision” to better communicate the outcome.</p>
                 </div>
               </div>
               <div class="col-12 col-md-6">
-                <div class="bg-dark p-4 rounded-4 h-100">
+                <div class="rms-final-design-card p-4 rounded-4 h-100">
                   <h4 class="h6">Improve onboarding</h4>
                   <p class="text-tertiary mb-0">As extra features were outside the scope, we used this feedback to brief our visual team on creating a short onboarding video that could be shared with clients, helping reviewers understand the dashboard and get started with the review process.</p>
                 </div>
