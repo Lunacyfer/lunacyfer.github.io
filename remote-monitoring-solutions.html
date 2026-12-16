@@ -69,7 +69,26 @@ url("fonts/inter-v12-latin-500.woff") format("woff"); /* Chrome 6+, Firefox 3.6+
 url("fonts/inter-v12-latin-700.woff") format("woff"); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
       }
       .rms-final-design-card {
-        background-color: #202020 !important;
+        background-color: #512eab !important;
+      }
+      .PearsonBrand,
+      .PearsonBrand *,
+      .rms-final-design-card,
+      .rms-final-design-card * {
+        color: #fff !important;
+      }
+      .mapping-requirements-box .mapping-box-icon,
+      .study-objective-box .mapping-box-icon,
+      .rms-final-design-card .mapping-box-icon {
+        display: block;
+        width: 52px;
+        height: 52px;
+        object-fit: contain;
+        margin: 0 auto 1.5rem;
+      }
+      .mapping-requirements-box li > .fw-semibold {
+        color: #aaa5ee !important;
+        font-weight: 600 !important;
       }
     </style>
   <!-- InstanceBeginEditable name="head" -->
@@ -252,7 +271,8 @@ To explore this opportunity, I partnered with our Product Manager and a fellow P
           
           <div class="row gx-5 mt-4">
             <div class="col-12 col-md-6">
-              <div class="col-12 PearsonBrand p-5 mt-3 rounded-4">
+              <div class="col-12 PearsonBrand p-5 mt-3 rounded-4 mapping-requirements-box">
+                <img src="img/RMS_icon1.png" class="mapping-box-icon" alt="" />
                 <h4 class="h6">What was defined as must have</h4>
                 <ul class="text-tertiary mb-0">
                   <li><span class="fw-semibold">Recording consent:</span> Clear consent form explaining recording terms.</li>
@@ -263,7 +283,8 @@ To explore this opportunity, I partnered with our Product Manager and a fellow P
               </div>
             </div>
             <div class="col-12 col-md-6">
-              <div class="col-12 PearsonBrand p-5 mt-3 rounded-4">
+              <div class="col-12 PearsonBrand p-5 mt-3 rounded-4 mapping-requirements-box">
+                <img src="img/RMS_icon2.png" class="mapping-box-icon" alt="" />
                 <h4 class="h6">What needed to be validate</h4>
                 <p class="text-tertiary">We also identified several scenarios that could influence the experience and required further validation:</p>
                 <ul class="text-tertiary mb-0">
@@ -380,19 +401,22 @@ To explore this opportunity, I partnered with our Product Manager and a fellow P
             <h3>Study objectives</h3>
             <div class="row gx-4 gy-4">
               <div class="col-12 col-md-4">
-                <div class="PearsonBrand p-4 rounded-4 h-100">
+                <div class="PearsonBrand p-4 rounded-4 h-100 study-objective-box">
+                  <img src="img/RMS_icon2.png" class="mapping-box-icon" alt="" />
                   <h4 class="h6">Navigation &amp; discoverability</h4>
                   <p class="text-tertiary mb-0">Could reviewers intuitively find the information and tools they needed?</p>
                 </div>
               </div>
               <div class="col-12 col-md-4">
-                <div class="PearsonBrand p-4 rounded-4 h-100">
+                <div class="PearsonBrand p-4 rounded-4 h-100 study-objective-box">
+                  <img src="img/RMS_icon2.png" class="mapping-box-icon" alt="" />
                   <h4 class="h6">Interpreting AI flags</h4>
                   <p class="text-tertiary mb-0">Did severity levels and flagged events provide enough context to support their decisions?</p>
                 </div>
               </div>
               <div class="col-12 col-md-4">
-                <div class="PearsonBrand p-4 rounded-4 h-100">
+                <div class="PearsonBrand p-4 rounded-4 h-100 study-objective-box">
+                  <img src="img/RMS_icon2.png" class="mapping-box-icon" alt="" />
                   <h4 class="h6">Review workflow</h4>
                   <p class="text-tertiary mb-0">Could reviewers move between recordings, investigate flagged frames and confidently submit their assessment?</p>
                 </div>
@@ -411,40 +435,49 @@ To explore this opportunity, I partnered with our Product Manager and a fellow P
             </div>
           </div>
 
-          <div class="mt-5">
-            <h3>Shaping the final design</h3>
-            <p class="text-secondary">The findings informed the UX refinements we implemented in the final dashboard, making the review process clearer and more efficient while better supporting admins in making the final assessment:</p>
-            <div class="row gx-4 gy-4">
-              <div class="col-12 col-md-6">
-                <div class="rms-final-design-card p-4 rounded-4 h-100">
-                  <h4 class="h6">Clarify terminology</h4>
-                  <p class="text-tertiary mb-0">Rename ambiguous labels such as “Number of resumes” to “Test restarts”.</p>
-                </div>
-              </div>
-              <div class="col-12 col-md-6">
-                <div class="rms-final-design-card p-4 rounded-4 h-100">
-                  <h4 class="h6">Reduce unnecessary scrolling</h4>
-                  <p class="text-tertiary mb-0">Bring flagged events closer to video playback, making investigation easier.</p>
-                </div>
-              </div>
-              <div class="col-12 col-md-6">
-                <div class="rms-final-design-card p-4 rounded-4 h-100">
-                  <h4 class="h6">Clarify the primary action</h4>
-                  <p class="text-tertiary mb-0">Replace “Complete Review” with “Submit Decision” to better communicate the outcome.</p>
-                </div>
-              </div>
-              <div class="col-12 col-md-6">
-                <div class="rms-final-design-card p-4 rounded-4 h-100">
-                  <h4 class="h6">Improve onboarding</h4>
-                  <p class="text-tertiary mb-0">As extra features were outside the scope, we used this feedback to brief our visual team on creating a short onboarding video that could be shared with clients, helping reviewers understand the dashboard and get started with the review process.</p>
-                </div>
-              </div>
-            </div>
-            
-          </div>
         </div>
       </div>
       <!-- DASHBOARD EXPERIENCE VALIDATION -->
+
+      <!-- SHAPING THE FINAL DESIGN -->
+      <div class="container bg-dark px-vw-5 py-vh-3 rounded-5 shadow mt-5">
+        <h3>Shaping the final design</h3>
+        <p class="text-secondary">The findings informed the UX refinements we implemented in the final dashboard, making the review process clearer and more efficient while better supporting admins in making the final assessment:</p>
+        <div class="row gx-4 gy-4">
+          <div class="col-12 col-md-6">
+            <div class="rms-final-design-card p-4 rounded-4 h-100">
+              <img src="img/RMS_icon3.png" class="mapping-box-icon" alt="" />
+              <h4 class="h6">Clarify terminology</h4>
+              <p class="text-tertiary mb-0">Rename ambiguous labels such as “Number of resumes” to “Test restarts”.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <div class="rms-final-design-card p-4 rounded-4 h-100">
+              <img src="img/RMS_icon3.png" class="mapping-box-icon" alt="" />
+              <h4 class="h6">Reduce unnecessary scrolling</h4>
+              <p class="text-tertiary mb-0">Bring flagged events closer to video playback, making investigation easier.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <div class="rms-final-design-card p-4 rounded-4 h-100">
+              <img src="img/RMS_icon3.png" class="mapping-box-icon" alt="" />
+              <h4 class="h6">Clarify the primary action</h4>
+              <p class="text-tertiary mb-0">Replace “Complete Review” with “Submit Decision” to better communicate the outcome.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <div class="rms-final-design-card p-4 rounded-4 h-100">
+              <img src="img/RMS_icon3.png" class="mapping-box-icon" alt="" />
+              <h4 class="h6">Improve onboarding</h4>
+              <p class="text-tertiary mb-0">As extra features were outside the scope, we used this feedback to brief our visual team on creating a short onboarding video that could be shared with clients, helping reviewers understand the dashboard and get started with the review process.</p>
+            </div>
+          </div>
+        </div>
+        <p class="mt-4 mb-0">
+          <a href="img/RMS_UI.jpg" target="_blank" rel="noopener noreferrer" class="link-fancy link-fancy-light">View the final UI</a>
+        </p>
+      </div>
+      <!-- SHAPING THE FINAL DESIGN -->
 
       <!-- DASHBOARD PROTOTYPE AND VALIDATION METRICS -->
       <div class="container bg-black px-vw-5 py-vh-3 rounded-5 shadow">
