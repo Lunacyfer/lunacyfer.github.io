@@ -68,6 +68,10 @@ url("fonts/inter-v12-latin-500.woff") format("woff"); /* Chrome 6+, Firefox 3.6+
         src: local(""), url("fonts/inter-v12-latin-700.woff2") format("woff2"),
 url("fonts/inter-v12-latin-700.woff") format("woff"); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
       }
+      .rm-home-feature-video {
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+      }
     </style>
   <!-- InstanceBeginEditable name="head" -->
     <!-- InstanceEndEditable -->
@@ -157,25 +161,28 @@ url("fonts/inter-v12-latin-700.woff") format("woff"); /* Chrome 6+, Firefox 3.6+
 
       <!-- BOLD INTRO -->
 
-      <!-- TWO COLUMNS: ROOM SCAN AND PEEKABOO -->
+      <!-- FEATURED REMOTE MONITORING CARD -->
       <div class="bg-black" id="portfolioboxes">
-        <div class="container bg-black px-vw-5 py-vh-1 rounded-5 shadow">
-          <div class="row">
-            <div class="col-12">
-              <div class="card bg-transparent mb-5 scale-card" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Open the Pearson Remote Monitoring Project case study" onclick="showRoomScanPasswordDialog('remote-monitoring-solutions.html')" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();showRoomScanPasswordDialog('remote-monitoring-solutions.html');}" data-aos="zoom-in-up">
-                <div class="bg-dark shadow rounded-5 p-0 cliccablebox">
-                  <div class="position-relative">
-                    <video class="img-fluid rounded-5 no-bottom-radius portfolio-card-video" src="img/RM_home.mp4" autoplay muted loop playsinline preload="auto" poster="img/remote-monitoring-dashboard-overview.png" aria-label="Pearson Remote Monitoring Project preview"></video>
-                    <span class="new-tag">New</span>
-                  </div>
-                  <div class="p-4">
-                    <h4>Pearson Remote Monitoring Project</h4>
-                    <p class="text-tertiary">Web responsive B2B, B2B2C</p>
-                  </div>
-                </div>
+        <div class="container bg-black px-vw-5 rounded-5 shadow">
+          <div class="card bg-transparent mb-5 scale-card" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Open the Pearson Remote Monitoring Project case study" onclick="showRoomScanPasswordDialog('remote-monitoring-solutions.html')" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();showRoomScanPasswordDialog('remote-monitoring-solutions.html');}" data-aos="zoom-in-up">
+            <div class="bg-dark shadow rounded-5 p-0 cliccablebox">
+              <div class="position-relative">
+                <video class="img-fluid rounded-5 no-bottom-radius portfolio-card-video rm-home-feature-video" src="img/RM_home.mp4" autoplay muted loop playsinline preload="auto" poster="img/remote-monitoring-dashboard-overview.png" aria-label="Pearson Remote Monitoring Project preview"></video>
+                <span class="new-tag">New</span>
+              </div>
+              <div class="p-4">
+                <h4>Pearson Remote Monitoring Project</h4>
+                <p class="text-tertiary">Web responsive B2B, B2B2C</p>
               </div>
             </div>
           </div>
+        </div>
+      </div>
+      <!-- FEATURED REMOTE MONITORING CARD -->
+
+      <!-- TWO COLUMNS: ROOM SCAN AND PEEKABOO -->
+      <div class="bg-black" id="portfolioboxes">
+        <div class="container bg-black px-vw-5 py-vh-1 rounded-5 shadow">
           <div class="row gx-5">
             <div class="col-12 col-md-6">
               <div class="card bg-transparent mb-5 scale-card" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Open the Room Scan case study" onclick="showRoomScanPasswordDialog('room-scan.html')" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();showRoomScanPasswordDialog('room-scan.html');}" data-aos="zoom-in-up">
